@@ -24,7 +24,7 @@ Started in network engineering (SSL-VPN / load balancers / firewalls), moved thr
 - Process improvement and automation with Google Apps Script and Ansible/YAML: parameter-driven build runbooks, inventory alerting, and other operational tooling
 
 ### Network SIer (2017 – 2021)
-- Detailed design, build, on-site deployment, and technical support for SSL-VPN and load balancer products (Array AG / APV, Radware Alteon, A10 Thunder), plus firewalls and proxies (Palo Alto, FortiGate, Cisco ASA, ProxySG)
+- Detailed design, build, on-site deployment, and technical support for SSL-VPN and load balancer products (Array AG / APV, Radware Alteon, A10 Thunder), plus firewalls, proxies, and security products (Palo Alto, FortiGate, Cisco ASA, ProxySG, Menlo Security, Zscaler, Tenable)
 - 20+ Array AG deployment projects for finance, manufacturing, healthcare, and other industries; team leader
 - Technical support handling 10–15 inquiries per month, including reproduction testing and vendor escalation
 - Nationwide QoS rollout across 12 branch routers for Zoom traffic breakout, verified in a lab to avoid downtime on a 24/7 call-center network
