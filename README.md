@@ -3,14 +3,12 @@
 Cloud infrastructure and security engineer based in Japan.
 Started in network engineering (SSL-VPN / load balancers / firewalls), moved through SDN-based carrier network services and public cloud operations, and now focus on Google Cloud infrastructure, governance, and automation.
 
-## What I do
-- Design, migration, and operation of Google Cloud infrastructure
-- Cloud governance, IAM, organization policy, and audit logging
-- Infrastructure automation with Terraform
-- Google Workspace administration and automation
-- AI-assisted software development (Claude Code, Gemini CLI, MCP)
-
 ## Career
+
+### Google Cloud infrastructure & security (Present)
+- Design, migration, and operation of Google Cloud infrastructure; governance with IAM, Organization Policy, and audit logging
+- Infrastructure automation with Terraform; Google Workspace administration and automation
+- AI-assisted development workflows (Claude Code, Gemini CLI, MCP)
 
 ### Telecom carrier (2021 – 2023)
 
@@ -32,7 +30,7 @@ Started in network engineering (SSL-VPN / load balancers / firewalls), moved thr
 ## Skills
 - **Cloud**: Google Cloud (IAM, Organization Policy, Cloud Run, BigQuery, Firestore), Azure, AWS
 - **IaC / Automation**: Terraform, Ansible, Google Apps Script, Python
-- **Network / Security**: SSL-VPN, load balancers, firewalls, SDN, Zscaler, SSL certificates
+- **Network / Security**: SSL-VPN, load balancers, firewalls, SDN, Zscaler, Menlo Security, Tenable
 - **Other**: Linux, Docker, technical documentation, troubleshooting, team leadership
 
 ## Certifications
