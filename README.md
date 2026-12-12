@@ -1,16 +1,13 @@
-## Hi there 👋
+# Kento Miura
 
-<!--
-**miuken327/miuken327** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud infrastructure and security engineer based in Japan.
 
-Here are some ideas to get you started:
+## What I do
+- Design, migration, and operation of Google Cloud infrastructure
+- Cloud governance, IAM, organization policy, and audit logging
+- Infrastructure automation with Terraform
+- Google Workspace administration and automation
+- AI-assisted software development (Claude Code, Gemini CLI, MCP)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+Google Cloud · Terraform · Python · Go · Docker · BigQuery · Cloud Run · Firestore
