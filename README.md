@@ -135,6 +135,7 @@ Google Cloud 認定資格14種（2025年時点の全資格）の取得実績が�
 ## 表彰
 - Google Cloud Partner Top Engineer 2026
 - Google Cloud Partner All Certification Holders 2025
+- FY27 ベストパフォーマー賞（社内表彰）— チーム内の課題へのオーナーシップ、リーダー的業務・メンバー育成・実装、未経験領域への積極的な挑戦が評価され受賞
 
 ## 資格・取得実績
 - **Google Cloud 認定資格 14種の取得実績**（2025年時点の全資格。Professional 9種を含む、一部失効済み）
